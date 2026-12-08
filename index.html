@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- AUTO-UPDATED: 2026-11-08 12:59 (KST) by github-profile-updater -->
+<!-- AUTO-UPDATED: 2026-12-09 07:42 (KST) by github-profile-updater -->
 
 <html lang="ko">
 <head>
@@ -72,7 +72,7 @@
 <p class="text-center max-w-3xl mx-auto text-slate-600 mb-10" data-lang-key="overview.desc"></p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center mb-12">
 <div class="card p-6">
-<div class="text-5xl font-bold text-blue-600" id="total-citations">211</div>
+<div class="text-5xl font-bold text-blue-600" id="total-citations">219</div>
 <div class="mt-2 text-slate-500" data-lang-key="overview.citations"></div>
 </div>
 <div class="card p-6">
@@ -149,6 +149,16 @@
 <div data-lang-key="peer_review.drones"></div>
 <div data-lang-key="peer_review.sensors"></div>
 <div data-lang-key="peer_review.water"></div>
+</div>
+<div class="mt-8 border-t border-slate-200 pt-6 max-w-4xl mx-auto">
+<h4 class="font-bold text-lg text-slate-800 mb-2" data-lang-key="peer_review.recent_title"></h4>
+<p class="text-sm text-slate-500 mb-4" data-lang-key="peer_review.recent_note"></p>
+<ul class="space-y-3 text-sm text-slate-700">
+<li data-lang-key="peer_review.recent_jbe"></li>
+<li data-lang-key="peer_review.recent_ag"></li>
+<li data-lang-key="peer_review.recent_sr"></li>
+<li data-lang-key="peer_review.recent_gps"></li>
+</ul>
 </div>
 </div>
 </section>
@@ -263,6 +273,12 @@ document.addEventListener('DOMContentLoaded', function () {
             "peer_review.drones": "Drones (1회)",
             "peer_review.sensors": "Sensors (1회)",
             "peer_review.water": "Water (1회)",
+            "peer_review.recent_title": "확인된 최근 심사 이력",
+            "peer_review.recent_note": "2026년 12월에 확인한 최근 2년간의 심사 완료 내역입니다. 기존 집계와 중복될 수 있으며, 같은 원고의 재심사도 각각 표시합니다.",
+            "peer_review.recent_jbe": "<strong>Journal of Biosystems Engineering</strong> — 2026.11.06 (v2.0), 2026.11.27 (v3.0), 2026.12.08 (v4.0)",
+            "peer_review.recent_ag": "<strong>Applied Geomatics</strong> — 2026.10.31 (v1.1)",
+            "peer_review.recent_sr": "<strong>Scientific Reports</strong> — 2025.02.20 (2건), 2025.08.22 (1건)",
+            "peer_review.recent_gps": "<strong>GPS Solutions</strong> — 2025.03.01 (2건)",
             "skills.title": "보유 기술 및 자격",
             "skills.desc": "핵심 기술 역량과 자격.",
             "skills.geo.title": "공간정보 기술",
@@ -327,6 +343,12 @@ document.addEventListener('DOMContentLoaded', function () {
             "peer_review.drones": "Drones (1 review)",
             "peer_review.sensors": "Sensors (1 review)",
             "peer_review.water": "Water (1 review)",
+            "peer_review.recent_title": "Recent completed reviews",
+            "peer_review.recent_note": "Completed reviews from the two-year history supplied in December 2026. These may overlap with the totals above; review rounds for the same manuscript are listed separately.",
+            "peer_review.recent_jbe": "<strong>Journal of Biosystems Engineering</strong> — 6 Nov 2026 (v2.0), 27 Nov 2026 (v3.0), 8 Dec 2026 (v4.0)",
+            "peer_review.recent_ag": "<strong>Applied Geomatics</strong> — 31 Oct 2026 (v1.1)",
+            "peer_review.recent_sr": "<strong>Scientific Reports</strong> — 20 Feb 2025 (2 reviews), 22 Aug 2025 (1 review)",
+            "peer_review.recent_gps": "<strong>GPS Solutions</strong> — 1 Mar 2025 (2 reviews)",
             "skills.title": "Skills & Certifications",
             "skills.desc": "Core competencies and national technical qualifications.",
             "skills.geo.title": "Geospatial Technologies",
@@ -451,7 +473,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 labels: ['2021', '2022', '2023', '2024', '2025'],  // Python이 채움
                 datasets: [{
                     label: langData[lang]['chart.label'],
-                    data: [7, 15, 17, 34, 58],   // Python이 채움
+                    data: [7, 14, 17, 34, 58],   // Python이 채움
                     backgroundColor: 'rgba(59, 130, 246, 0.5)',
                     borderColor: 'rgba(59, 130, 246, 1)',
                     borderWidth: 1,
