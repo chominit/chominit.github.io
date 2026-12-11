@@ -173,6 +173,7 @@ footer { background:#112b42!important; color:#adc3d0!important; border:0!importa
 <button class="filter-btn px-4 py-2 text-sm font-medium text-gray-900 bg-white border-t border-b border-gray-200 hover:bg-gray-100" data-filter="International Journal" data-lang-key="publications.filter.intl" type="button"></button>
 <button class="filter-btn px-4 py-2 text-sm font-medium text-gray-900 bg-white border-t border-b border-r border-gray-200 hover:bg-gray-100" data-filter="Domestic Journal" data-lang-key="publications.filter.domestic" type="button"></button>
 <button class="filter-btn px-4 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 rounded-r-md hover:bg-gray-100" data-filter="Thesis" data-lang-key="publications.filter.thesis" type="button"></button>
+<button class="filter-btn px-4 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 hover:bg-gray-100" data-filter="Preprint" data-lang-key="publications.filter.preprint" type="button"></button>
 </div>
 </div>
 <div>
@@ -216,8 +217,15 @@ footer { background:#112b42!important; color:#adc3d0!important; border:0!importa
 <div class="section-kicker">ACADEMIC SERVICE</div>
 <h3 class="section-title" data-lang-key="peer_review.title"></h3>
 <p class="text-center max-w-3xl mx-auto text-slate-600 mb-10" data-lang-key="peer_review.desc"></p>
-<div class="card p-6"><h4 class="font-bold text-lg text-slate-800 mb-5 text-center" data-lang-key="peer_review.journals"></h4>
-<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl mx-auto"><div>KSCE Journal of Civil Engineering</div><div>Expert Systems with Applications</div><div>Measurement</div><div>Computers &amp; Electrical Engineering</div><div>GPS Solutions</div><div>Scientific Reports</div><div>Drones</div><div>Sensors</div><div>Water</div><div>Journal of Biosystems Engineering</div><div>Applied Geomatics</div></div></div></section>
+<div class="card p-6">
+<h4 class="font-bold text-lg text-slate-800 mb-5 text-center" data-lang-key="peer_review.baseline"></h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl mx-auto"><div>KSCE Journal of Civil Engineering <strong>(15<span data-lang-key="peer_review.times"></span>)</strong></div><div>Expert Systems with Applications <strong>(9<span data-lang-key="peer_review.times"></span>)</strong></div><div>Measurement <strong>(2<span data-lang-key="peer_review.times"></span>)</strong></div><div>Computers &amp; Electrical Engineering <strong>(2<span data-lang-key="peer_review.times"></span>)</strong></div><div>GPS Solutions <strong>(2<span data-lang-key="peer_review.times"></span>)</strong></div><div>Scientific Reports <strong>(2<span data-lang-key="peer_review.times"></span>)</strong></div><div>Drones <strong>(1<span data-lang-key="peer_review.times"></span>)</strong></div><div>Sensors <strong>(1<span data-lang-key="peer_review.times"></span>)</strong></div><div>Water <strong>(1<span data-lang-key="peer_review.times"></span>)</strong></div></div>
+<h4 class="font-bold text-lg text-slate-800 mt-10 mb-3 text-center" data-lang-key="peer_review.additional"></h4>
+<p class="text-center text-sm text-slate-500 max-w-3xl mx-auto mb-5" data-lang-key="peer_review.additional_desc"></p>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl mx-auto"><div>Journal of Biosystems Engineering <strong>(3<span data-lang-key="peer_review.times"></span>)</strong></div><div>Applied Geomatics <strong>(1<span data-lang-key="peer_review.times"></span>)</strong></div><div>Scientific Reports <strong>(3<span data-lang-key="peer_review.times"></span>)</strong></div><div>GPS Solutions <strong>(2<span data-lang-key="peer_review.times"></span>)</strong></div></div>
+<h4 class="font-bold text-lg text-slate-800 mt-10 mb-5 text-center" data-lang-key="peer_review.other"></h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl mx-auto"><div>ISPRS Open Journal of Photogrammetry and Remote Sensing</div><div>Physical Communication</div><div>Aerospace Science and Technology</div><div>Measurement: Sensors</div><div>Journal of Infrastructure Intelligence and Resilience</div><div>The Egyptian Journal of Remote Sensing and Space Science</div><div>Array</div><div>Developments in the Built Environment</div><div>Journal of Marine Science and Engineering</div></div>
+</div></section>
 <section class="mb-16 scroll-mt-20" id="skills">
 <div class="section-kicker">EXPERTISE</div>
 <h3 class="section-title" data-lang-key="skills.title"></h3>
@@ -347,12 +355,18 @@ document.addEventListener('DOMContentLoaded', function () {
             "publications.filter.intl": "국제 학술지",
             "publications.filter.domestic": "국내 학술지",
             "publications.filter.thesis": "학위 논문",
+            "publications.filter.preprint": "프리프린트",
             "publications.sortBy": "정렬 기준:",
             "publications.sort.year": "최신순",
             "publications.sort.citations": "피인용순",
             "publications.citedBy": "피인용",
             "publications.citations_unavailable": "피인용 정보 미확인",
             "publications.noResult": "선택한 필터에 해당하는 논문이 없습니다.",
+            "peer_review.baseline": "기존 심사 집계: 35회 · 9개 저널",
+            "peer_review.additional": "추가로 확인한 최근 심사: 9회",
+            "peer_review.additional_desc": "제출해 주신 최근 2년 심사 이력입니다. 기존 집계 및 ORCID 기록과의 중복 여부를 확인 중이므로 합산하지 않았습니다.",
+            "peer_review.other": "ORCID 및 이메일에서 확인한 기타 심사 저널",
+            "peer_review.times": "회",
             "peer_review.journals": "심사 참여 학술지",
             "peer_review.title": "논문 심사 활동",
             "peer_review.desc": "국제 학술지의 동료 심사에 참여하고 있습니다.",
@@ -437,12 +451,18 @@ document.addEventListener('DOMContentLoaded', function () {
             "publications.filter.intl": "Int'l Journal",
             "publications.filter.domestic": "Domestic Journal",
             "publications.filter.thesis": "Thesis",
+            "publications.filter.preprint": "Preprint",
             "publications.sortBy": "Sort by:",
             "publications.sort.year": "Year (Newest)",
             "publications.sort.citations": "Citations (Most)",
             "publications.citedBy": "Cited by",
             "publications.citations_unavailable": "Citations unavailable",
             "publications.noResult": "No publications found for the selected filters.",
+            "peer_review.baseline": "Previous review record: 35 reviews · 9 journals",
+            "peer_review.additional": "Additional recent review records: 9 reviews",
+            "peer_review.additional_desc": "Recent reviews supplied by the reviewer. These are shown separately while overlap with the previous record and ORCID is verified.",
+            "peer_review.other": "Other journals verified in ORCID and email",
+            "peer_review.times": " reviews",
             "peer_review.journals": "Journals reviewed for",
             "peer_review.title": "Peer Review Activities",
             "peer_review.desc": "Contributing to the academic community by participating in peer review.",
@@ -473,7 +493,7 @@ document.addEventListener('DOMContentLoaded', function () {
             { title: '초광대역 기반 실내 측위 정확도 향상을 위한 4개 앵커의 최적 배치 (JIF 91%)', authors: '조정민, 이병길', journal: 'Expert Systems with Applications', year: 2024, citations: 29, scholarKey: "optimallayoutoffouranchorstoimproveaccuracyofultrawidebandbasedindoorpositioning", type: 'International Journal', tags: ['UWB'] },
             { title: '2.4 GHz WiFi를 이용한 3D 실내 측위의 한계', authors: '정승진, 조정민, 이병길', journal: '한국측량학회지', year: 2024, citations: 6, scholarKey: "limitationsof3dindoorpositioningusing24ghzwifi", type: 'International Journal', tags: ['UWB'] },
             { title: '현장 시험을 통한 암반층에 설치된 마이크로파일의 침하량 산정 방법', authors: '황태현, 조정민, 이영생', journal: 'GEOMECHANICS AND ENGINEERING', year: 2022, citations: 12, scholarKey: "calculationmethodforsettlementofmicropileinstalledinrocklayersthroughfieldtests", type: 'International Journal', tags: ['ROS'] },
-            { title: '건설 현장에서의 UWB를 활용한 실시간 실내 측위 및 안전 어플리케이션', authors: '조정민, 정승진, 김주용, 김광희, 이종석, 이병길', journal: 'KSCE Journal of Civil Engineering', year: 2025, citations: 16, scholarKey: "realtimeindoorlocalizationandsafetyapplicationsusinguwbinconstruction", type: 'International Journal', tags: ['UWB'] },
+            { title: '건설 현장에서의 UWB를 활용한 실시간 실내 측위 및 안전 어플리케이션', authors: '조정민, 정승진, 김주용, 김광희, 이지선, 이병길', journal: 'KSCE Journal of Civil Engineering', year: 2025, citations: 16, scholarKey: "realtimeindoorlocalizationandsafetyapplicationsusinguwbinconstruction", type: 'International Journal', tags: ['UWB'] },
             { title: '네트워크 RTK UAV를 이용한 사면의 변위 계측에 관한 연구', authors: '조정민, 이종석, 양재우, 이병길', journal: '한국방재학회 논문집', year: 2021, citations: 1, scholarKey: "astudyonthedisplacementmeasurementoftheslopeusingnetworkrtkuav", type: 'Domestic Journal', tags: ['UAV'] },
             { title: '정정: 소규모 현장에서의 UWB 적용을 위한 앵커 배치 및 3D 측위 알고리즘 연구', authors: '조정민, 정승진, 이병길', journal: 'KSCE Journal of Civil Engineering', year: 2024, citations: null, type: 'International Journal', tags: ['UWB'] },
             { title: '고정밀 3D 매핑을 위한 UAV 사진측량의 최적 지상기준점 배치 (JIF 90%)', authors: '조정민, 정승진, 이병길', journal: 'Measurement', year: 2026, citations: 15, scholarKey: "optimalgroundcontrolpointlayoutforuavphotogrammetryinhighprecision3dmapping", type: 'International Journal', tags: ['UAV'] },
@@ -483,7 +503,8 @@ document.addEventListener('DOMContentLoaded', function () {
             { title: '포인트 클라우드 데이터와 IoT 기술 기반의 통합 스마트 건설 모니터링 시스템 구현', authors: '김주용, 강수현, 조정민, 정승진, 김상희, 성영제, 이병길, 김광희', journal: 'Sensors', year: 2025, citations: 19, scholarKey: "implementationofintegratedsmartconstructionmonitoringsystembasedonpointclouddataandiottechnique", type: 'International Journal', tags: ['ROS', 'UAV'] },
             { title: 'UAV 이미지 기반 딥러닝 모델을 활용한 포트홀 검출 연구', authors: '조정민, 이병길', journal: '한국측량학회지', year: 2023, citations: 0, scholarKey: "uav이미지기반의기훈련된딥러닝모델을활용한포트홀검출에관한연구", type: 'Domestic Journal', tags: ['UAV'] },
             { title: 'RTK 신호가 단절된 UAV의 항공삼각측량 정확도 평가 연구', authors: '조정민, 이병길', journal: '한국측량학회지', year: 2022, citations: 0, scholarKey: "rtk신호가단절된uav의항공삼각측량정확도평가연구", type: 'Domestic Journal', tags: ['UAV'] },
-            { title: 'Lightweighting Point Clouds for Linear Object Extraction', authors: 'J Cho, B Lee', journal: 'Under Review', year: 2026, citations: null, type: 'International Journal', tags: ['ROS'] },
+            { title: '사진측량과 딥러닝을 이용한 선형 객체 추출을 위한 점군 경량화', authors: '조정민, 이병길', journal: 'SSRN Electronic Journal (Preprint)', year: 2024, citations: 0, scholarKey: "lightweightingpointcloudsforlinearobjectextractioninoldurbanextractioninoldurbanlooselycoupleddeeplearningandphotogrammetry", type: 'Preprint', tags: ['UAV'] },
+            { title: '사진측량과 딥러닝을 통한 선형 특징 강화 점군 생성 및 추출', authors: '조정민, 이병길', journal: 'KSCE Journal of Civil Engineering', year: 2026, citations: 0, scholarKey: "linearfeatureenhancedpointcloudgenerationandextractionviaphotogrammetryanddeeplearning", type: 'International Journal', tags: ['UAV'] },
         ],
         en: [
             { title: 'Application of UAV Photogrammetry to Slope-Displacement Measurement', authors: 'J Cho, J Lee, B Lee', journal: 'KSCE Journal of Civil Engineering', year: 2022, citations: 27, scholarKey: "applicationofuavphotogrammetrytoslopedisplacementmeasurement", type: 'International Journal', tags: ['UAV'] },
@@ -504,7 +525,8 @@ document.addEventListener('DOMContentLoaded', function () {
             { title: 'Implementation of Integrated Smart Construction Monitoring System Based on Point Cloud Data and IoT Technique', authors: 'JY Kim, S Kang, J Cho, S Jeong, S Kim, Y Sung, B Lee, GH Kim', journal: 'Sensors', year: 2025, citations: 19, scholarKey: "implementationofintegratedsmartconstructionmonitoringsystembasedonpointclouddataandiottechnique", type: 'International Journal', tags: ['ROS', 'UAV'] },
             { title: 'Pothole Detection Research Using Pre-trained Deep Learning Models Based on UAV Images', authors: 'J Cho, B Lee', journal: 'Journal of the Korean Society of Surveying, Geodesy, Photogrammetry and Cartography', year: 2023, citations: 0, scholarKey: "uav이미지기반의기훈련된딥러닝모델을활용한포트홀검출에관한연구", type: 'Domestic Journal', tags: ['UAV'] },
             { title: 'Accuracy Evaluation of Aerial Triangulation of UAV with RTK Signal Interruption', authors: 'J Cho, B Lee', journal: 'Journal of the Korean Society of Surveying, Geodesy, Photogrammetry and Cartography', year: 2022, citations: 0, scholarKey: "rtk신호가단절된uav의항공삼각측량정확도평가연구", type: 'Domestic Journal', tags: ['UAV'] },
-            { title: 'Lightweighting Point Clouds for Linear Object Extraction', authors: 'J Cho, B Lee', journal: 'Under Review', year: 2026, citations: null, type: 'International Journal', tags: ['ROS'] },
+            { title: 'Lightweighting Point Clouds for Linear Object Extraction in Old Urban Extraction in Old Urban (Loosely Coupled Deep Learning and Photogrammetry)', authors: 'J Cho, B Lee', journal: 'SSRN Electronic Journal (Preprint)', year: 2024, citations: 0, scholarKey: "lightweightingpointcloudsforlinearobjectextractioninoldurbanextractioninoldurbanlooselycoupleddeeplearningandphotogrammetry", type: 'Preprint', tags: ['UAV'] },
+            { title: 'Linear Feature Enhanced Point Cloud Generation and Extraction via Photogrammetry and Deep Learning', authors: 'J Cho, B Lee', journal: 'KSCE Journal of Civil Engineering', year: 2026, citations: 0, scholarKey: "linearfeatureenhancedpointcloudgenerationandextractionviaphotogrammetryanddeeplearning", type: 'International Journal', tags: ['UAV'] },
         ]
     };
 
